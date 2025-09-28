@@ -1,0 +1,18 @@
+"""
+Reflection:
+When I first read the challenge, my main thought was how to balance simplicity with efficiency. 
+The task seemed straightforward, removing duplicates while keeping the order, but under a timed setting 
+it was important to resist overcomplicating the solution. My approach was to immediately think about 
+data structures that naturally handle uniqueness and ordering. A set stood out for its ability to track 
+seen values quickly, and pairing it with a list allowed me to preserve the order of elements.
+
+Working under a thirty minute limit shaped my decision making process. Rather than exploring multiple 
+strategies, I focused on the one that offered the clearest balance between readability and performance. 
+I avoided approaches that relied on repeated list membership checks, since they would have been inefficient 
+for larger inputs. Instead, the set and list combination gave me confidence in both correctness and runtime.
+
+The main compromise I made was skipping extra input validation and edge case handling beyond basic testing. 
+In a real world setting, I would include more robust checks, but the time limit pushed me to prioritize 
+a solution that demonstrated problem solving efficiency. Overall, the exercise emphasized how selecting 
+the right data structure under pressure can lead to both a clean and performant result.
+"""
